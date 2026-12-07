@@ -1,0 +1,14 @@
+{
+  "boss_theme": {
+    "subtitle": "greatone.subtitle.boss_theme",
+    "sounds": [
+      { "name": "minecraft:records/pigstep", "stream": true }
+    ]
+  },
+  "boss_final": {
+    "subtitle": "greatone.subtitle.boss_final",
+    "sounds": [
+      { "name": "minecraft:music/game/end/boss", "stream": true }
+    ]
+  }
+}

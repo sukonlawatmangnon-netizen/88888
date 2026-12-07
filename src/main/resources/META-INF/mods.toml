@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="greatone"
+version="1.0.0"
+displayName="The Forgotten Great One"
+authors="You"
+description='''
+แกะขนเทา "อยากยิ่งใหญ่" เพื่อนคู่ใจที่จดจำทุกการทรยศ
+ดูแลมันให้ดี... หรือเผชิญหน้ากับ "ผู้ยิ่งใหญ่ที่ถูกลืม"
+'''
+
+[[dependencies.greatone]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.greatone]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
